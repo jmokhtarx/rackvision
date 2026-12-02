@@ -25,10 +25,6 @@ Gmail password, OAuth token, or private credential belongs in the website code.
 7. Paste that URL into `contact-config.js` as the value of
    `window.RACKVISION_CONTACT_ENDPOINT`, then publish the site files.
 
-The web app must be publicly reachable to accept anonymous website submissions.
-It only accepts validated form fields; it does not return spreadsheet contents.
-The form also includes a honeypot field and a short duplicate-submission window.
-
 ## End-to-end verification
 
 1. Open the deployed site and submit a clearly labeled test inquiry using
